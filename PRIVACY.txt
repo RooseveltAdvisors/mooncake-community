@@ -1,0 +1,11 @@
+Mooncake Privacy Policy
+
+Mooncake connects this device directly to a computer that you select. It does not require an account or send your stream through a Mooncake server. The app does not use ads or tracking.
+
+During a stream, your host sends screen video and desktop audio to your device. Mooncake sends your input to that host. The microphone starts off. If you choose to start a stream with the microphone, Mooncake encrypts the audio and sends it to that host. Mooncake does not save a microphone recording. The software you run on the host can process or record the audio it receives.
+
+The app saves your settings and pairing information on your device. Remove a host in Mooncake to remove it from your host list. To revoke this device's access to a host, remove the client in the host's streaming software. Delete the app to remove its local data. To stop microphone access, use the in-stream Mute button or turn off the microphone permission in iOS Settings.
+
+Mooncake uses local network access to discover and connect to hosts. Network discovery and connection diagnostics can contact Moonlight's public connectivity services. Those services receive your public IP address. They do not receive your stream, microphone audio, or keyboard input.
+
+For support or privacy questions, visit https://github.com/RooseveltAdvisors/mooncake. Do not post private host addresses, logs with credentials, or personal information in a public issue.
